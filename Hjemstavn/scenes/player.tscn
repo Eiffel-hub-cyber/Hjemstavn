@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://gvci65cq1jps"]
+
+[ext_resource type="Texture2D" uid="uid://puwe38gclt8p" path="res://free assets/knight-idle.png" id="1_3vyb7"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_2yql7"]
+radius = 60.033325
+
+[node name="player" type="CharacterBody2D" unique_id=863730584]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=484807630]
+position = Vector2(0, -89)
+texture = ExtResource("1_3vyb7")
+hframes = 5
+vframes = 5
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=806053830]
+shape = SubResource("CircleShape2D_2yql7")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=157565479]
