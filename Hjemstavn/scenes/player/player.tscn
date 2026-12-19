@@ -1,11 +1,13 @@
 [gd_scene format=3 uid="uid://gvci65cq1jps"]
 
 [ext_resource type="Texture2D" uid="uid://puwe38gclt8p" path="res://free assets/knight-idle.png" id="1_8afob"]
+[ext_resource type="Script" uid="uid://dksvvv5ajx05e" path="res://scenes/player/player.gd" id="1_dovo2"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_2yql7"]
 radius = 60.033325
 
 [node name="player" type="CharacterBody2D" unique_id=863730584]
+script = ExtResource("1_dovo2")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=484807630]
 position = Vector2(0, -89)
